@@ -1,0 +1,149 @@
+/* ===== Global Styles ===== */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  background: linear-gradient(180deg, #f8fbff, #eef3f8);
+  color: #333;
+}
+
+
+/* Make all images small and responsive */
+img {
+  width: 300px;       /* small size */
+  height: 300px;      /* keeps aspect ratio square */
+  object-fit: cover;  /* crop neatly if needed */
+  display: block;
+  border-radius: 8px;
+  margin: 0 auto;     /* center images */
+}
+
+/* ===== Header & Navigation ===== */
+header {
+  background: linear-gradient(90deg, #e91e63, #3498db);
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  font-size: 2.2rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-shadow: 1px 2px 4px rgba(0,0,0,0.2);
+  margin: 0;
+  font-weight: bold;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav ul li {
+  display: inline-block;
+  margin: 0 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #ffeb3b;
+}
+
+/* ===== Main Content ===== */
+main {
+  max-width: 1100px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+h2 {
+  color: #3498db;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+}
+
+p {
+  margin-bottom: 15px;
+}
+
+/* ===== Services & Portfolio Grid ===== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: linear-gradient(180deg, #ffffff, #f3f6fa);
+  border: 1px solid #e6e9ef;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  overflow: hidden;
+  text-align: center; /* center the smaller images */
+  animation: fadeIn 0.8s ease forwards;
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.card img {
+  border-radius: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  width: 150px;       /* small consistent image size */
+  height: 150px;
+  object-fit: cover;
+}
+
+/* ===== Footer ===== */
+footer {
+  background: linear-gradient(90deg, #3498db, #e91e63);
+  box-shadow: 0 -3px 10px rgba(0,0,0,0.1);
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+}
+
+footer p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+/* ===== Responsive Adjustments ===== */
+@media (max-width: 768px) {
+  nav ul li {
+    display: block;
+    margin: 10px 0;
+  }
+  img, .card img {
+    width: 300px;      /* even smaller on mobile */
+    height: 300px;
+  }
+}
